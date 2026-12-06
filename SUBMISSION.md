@@ -2,7 +2,7 @@
 **Candidate Name:** Pranav Rupesh
 **Institution & Roll Identifier:** VIT | [YOUR ROLL NUMBER]
 **GitHub Repository Link:** https://github.com/pranavk31/yubi-challenge-bond-pricing
-**Target Commit Hash:** PENDING_FINAL_COMMIT_SHA
+**Target Commit Hash:** 19a553065309686901e5774706c89f249de20fea
 
 ## 1. Problem Definition
 - Price fixed-rate bullet bonds with no binary-float error: every financial value is a 28-digit `Decimal`.
